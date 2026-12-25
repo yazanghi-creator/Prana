@@ -7,6 +7,7 @@ import { Clock, Leaf, Dumbbell, Flame, Flower2, Zap, Wind, Star } from "lucide-r
 const services = [
   {
     id: 1,
+    guide: "schmerzfrei-massage",
     name: "Pain-Free Massage – 60 min",
     nameDe: "Schmerzfrei Massage – 60 Min.",
     description:
@@ -19,6 +20,7 @@ const services = [
   },
   {
     id: 2,
+    guide: "schmerzfrei-massage",
     name: "Pain-Free Massage – 30 min",
     nameDe: "Schmerzfrei Massage – 30 Min.",
     description:
@@ -31,6 +33,7 @@ const services = [
   },
   {
     id: 3,
+    guide: "schroepfen",
     name: "Cupping – Vacuum Therapy – Hijama",
     nameDe: "Schröpfen – Vakuumpumpen – Hacamat – حجامة",
     description:
@@ -43,6 +46,7 @@ const services = [
   },
   {
     id: 4,
+    guide: "sportmassage",
     name: "Sports & Strong Massage",
     nameDe: "Sport und Starke Massage",
     description:
@@ -55,6 +59,7 @@ const services = [
   },
   {
     id: 5,
+    guide: "sportmassage",
     name: "Sports Massage – 30 min",
     nameDe: "Starke Sport Massage – 30 Min.",
     description:
@@ -67,6 +72,7 @@ const services = [
   },
   {
     id: 6,
+    guide: "hot-stone-massage",
     name: "Hot Stone Massage",
     nameDe: "Hot Stone Massage",
     description:
@@ -79,6 +85,7 @@ const services = [
   },
   {
     id: 7,
+    guide: "aura-chakra-reinigung",
     name: "Aura & Chakra Cleansing – Energy Refilling",
     nameDe: "Aura und Chakra Reinigung und Energie Ausfüllen",
     description:
@@ -91,6 +98,7 @@ const services = [
   },
   {
     id: 8,
+    guide: "oel-massage",
     name: "Gentle Massage with Warm Oils – 30 min",
     nameDe: "Sanft Massage mit Warmen Ölen – 30 Min.",
     description:
@@ -103,6 +111,7 @@ const services = [
   },
   {
     id: 9,
+    guide: "oel-massage",
     name: "Gentle Massage with Warm Oils – 90 min",
     nameDe: "Sanft Massage mit Warmen Ölen – 90 Min.",
     description:
@@ -115,6 +124,7 @@ const services = [
   },
   {
     id: 10,
+    guide: "reflexzonenmassage",
     name: "Foot Reflexology – 60 min",
     nameDe: "Reflexzonenmassage Füße – 60 Min.",
     description:
@@ -174,6 +184,12 @@ export default function ServicesSection() {
                 <p className="text-[#4B2E1A]/70 text-sm mb-4 leading-relaxed">
                   {lang === "de" ? service.descriptionDe : service.description}
                 </p>
+                <Link
+                  href={`/ratgeber/${service.guide}`}
+                  className="inline-block -mt-2 mb-4 text-sm font-semibold text-[#2F4F4F] underline underline-offset-4 hover:text-[#1a3333]"
+                >
+                  {lang === "de" ? "Mehr erfahren" : "Learn more"}
+                </Link>
 
                 {/* Details */}
                 <div className="flex items-center justify-between mb-4">

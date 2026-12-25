@@ -5,6 +5,7 @@ export const translations = {
     nav: {
       about: "Über uns",
       services: "Leistungen",
+      guide: "Ratgeber",
       news: "Aktuelles",
       contact: "Kontakt",
       bookNow: "Jetzt buchen",
@@ -255,6 +256,7 @@ export const translations = {
     nav: {
       about: "About",
       services: "Services",
+      guide: "Guide",
       news: "News",
       contact: "Contact",
       bookNow: "Book Now",

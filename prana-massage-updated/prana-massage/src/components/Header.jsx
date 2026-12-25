@@ -23,6 +23,7 @@ export default function Header() {
     { href: "/", label: "Home" },
     { href: "#about", label: t("nav.about") },
     { href: "#services", label: t("nav.services") },
+    { href: "/ratgeber", label: t("nav.guide") },
     { href: "#news", label: t("nav.news") },
     { href: "#contact", label: t("nav.contact") },
     { href: "/booking", label: t("nav.bookNow"), isButton: true },

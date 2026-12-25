@@ -64,6 +64,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/ratgeber"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {t("nav.guide")}
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/booking"
                   className="text-gray-400 hover:text-white transition-colors"
                 >

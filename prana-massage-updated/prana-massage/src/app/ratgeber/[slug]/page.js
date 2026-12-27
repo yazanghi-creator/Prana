@@ -175,7 +175,7 @@ export default async function ArticlePage({ params }) {
         )}
 
         {/* Body sections */}
-        {a.sections.map((s) => (
+        {a.sections.filter((s) => !s.todo).map((s) => (
           <section key={s.heading}>
             <h2 className="text-2xl font-bold text-[#4B2E1A] mb-3">{s.heading}</h2>
             {s.todo ? (

@@ -9,7 +9,9 @@
 
 export const SITE_URL = "https://www.prana-massage.com";
 
-export const articles = [
+// All articles, including drafts. Drafts are kept here so their structure
+// is ready, but they are not published anywhere until `draft` is removed.
+const allArticles = [
   {
     slug: "prana-heilung",
     draft: true,
@@ -468,14 +470,14 @@ export const articles = [
         q: "Ist die Aura und Chakra Reinigung eine medizinische Behandlung?",
         a: "Nein. Es handelt sich um eine ganzheitliche Energiebehandlung, die keine ärztliche Diagnose oder Therapie ersetzt.",
       },
-      {
-        q: "Was ist der Unterschied zur Prana-Heilung?",
-        a: "Mehr dazu lesen Sie in unserem Artikel zur Prana-Heilung.",
-      },
     ],
     related: ["prana-heilung", "reflexzonenmassage"],
   },
 ];
+
+// Only finished articles are published: drafts get no page, no link and
+// no sitemap entry.
+export const articles = allArticles.filter((a) => !a.draft);
 
 export function getArticle(slug) {
   return articles.find((a) => a.slug === slug);
